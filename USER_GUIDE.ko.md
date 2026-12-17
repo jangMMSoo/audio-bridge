@@ -11,11 +11,11 @@
 
 ## Mac 설치
 
-1. [릴리스](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.1)에서
-   `AudioBridge-0.1.0-beta.1-macOS-universal.dmg`를 내려받습니다.
-2. DMG를 열고 `Buds Bridge.app`을 `Applications` 폴더로 끌어 넣습니다.
+1. [Mac 릴리스](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.2)에서
+   `AudioBridge-0.1.0-beta.2-macOS-universal.dmg`를 내려받습니다.
+2. DMG를 열고 `Audio Bridge.app`을 `Applications` 폴더로 끌어 넣습니다.
 3. DMG를 꺼낸 뒤 설치한 앱을 실행합니다. 독 아이콘 대신 메뉴바에 `BB OFF`가 나타납니다.
-4. 이 베타는 Apple Developer ID 서명과 공증 전입니다. 처음 실행이 차단되면, 다운로드 출처와
+4. 이 베타는 ad-hoc 서명된 버전이며 Apple 공증을 받지 않았습니다. 처음 실행이 차단되면, 다운로드 출처와
    SHA-256을 확인한 다음 **시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기**를 통해
    이 앱에 대해서만 승인할 수 있습니다. [Apple 공식 절차](https://support.apple.com/en-us/102445).
    시스템 전체 Gatekeeper를 끄거나 터미널로 보안 검사를 해제하지 마세요.
@@ -41,7 +41,7 @@
 
 ## Mac과 Galaxy 연결
 
-1. Mac 메뉴바 → **갤럭시 연결 코드 복사**. 네트워크 선택이 나타나면 Galaxy와 같은 Wi-Fi/LAN의
+1. Mac 메뉴바 → **휴대폰 연결 코드 복사**. 네트워크 선택이 나타나면 Galaxy와 같은 Wi-Fi/LAN의
    인터페이스를 선택합니다. VPN 주소는 선택하지 않습니다.
 2. `AB1:`로 시작하는 코드 전체를 본인만 볼 수 있는 방법으로 Galaxy에 전달합니다.
    이는 비밀번호처럼 취급할 연결 비밀입니다. 공용 채팅·스크린샷·이슈에 올리지 마세요.
@@ -83,7 +83,8 @@ Mac용 QR 표시는 이 베타에 포함하지 않습니다. Galaxy의 QR 스캔
 
 ## 업데이트와 삭제
 
-- 업데이트 전 Mac 앱을 종료하고 새 앱으로 교체합니다. Galaxy는 같은 서명의 새 APK를 덮어 설치합니다.
+- 업데이트 전 Mac 앱을 종료하고 새 앱으로 교체합니다. 이전 앱이 `Buds Bridge.app`으로
+  설치돼 있다면 새 앱으로 교체한 뒤 이전 앱을 휴지통으로 옮겨 중복 실행을 방지하세요. Galaxy는 같은 서명의 새 APK를 덮어 설치합니다.
   업데이트 때 권한을 다시 물으면 허용해 주세요. 두 기기의 앱 버전을 맞추는 것이 좋습니다.
 - 삭제 전 양쪽 자동 전환과 로그인/재부팅 후 시작을 끄고 앱을 종료합니다.
   Mac 앱을 휴지통으로 옮기거나 Galaxy의 앱 제거를 사용합니다.
