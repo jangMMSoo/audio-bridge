@@ -20,6 +20,8 @@ Intel Mac은 교차 빌드·파일 구조 검사만 통과했으며 실제 Intel
 Android 16 이하에는 자동 연결에 필요한 공개 Bluetooth API가 없어 이 APK를 설치할 수 없습니다.
 Mac 앱은 **Developer ID 서명·Apple 공증 전**이며, APK는 Google Play 배포본이 아닙니다.
 
+[개발자 후원 · Buy Me a Coffee](https://buymeacoffee.com/ntaro117)
+
 ## 처음 연결하기
 
 1. 같은 이어폰을 **Mac과 Galaxy 각각에 한 번 페어링**합니다. 두 기기를 같은 Wi-Fi에 연결합니다.
