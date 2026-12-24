@@ -8,9 +8,9 @@ Audio Bridge switches your Bluetooth earbuds between a Mac and a Galaxy phone wh
 
 | Download | Requirements |
 | --- | --- |
-| [macOS DMG · v0.1.0-beta.2](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.2/AudioBridge-0.1.0-beta.2-macOS-universal.dmg) | macOS 14.2 or later, Apple Silicon or Intel |
+| [macOS DMG · v0.1.0-beta.3](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.3/AudioBridge-0.1.0-beta.3-macOS-universal.dmg) | macOS 14.2 or later, Apple Silicon or Intel |
 | [Galaxy companion APK · v0.1.0-beta.1](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.1/AudioBridge-0.1.0-beta.1-android.apk) | Android 17 or later |
-| [Mac release notes and SHA-256](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.2) | ZIP alternative and checksums |
+| [Mac release notes and SHA-256](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.3) | ZIP alternative and checksums |
 
 [Support development on Buy Me a Coffee](https://buymeacoffee.com/ntaro117)
 
@@ -19,7 +19,7 @@ The Mac beta is ad hoc signed and has no Apple notarization. If macOS blocks the
 ## Getting started
 
 1. Pair the same earbuds with both devices and connect the devices to the same Wi-Fi network.
-2. Open the DMG, drag **Audio Bridge.app** to **Applications**, and launch it. Look for **BB OFF** in the Mac menu bar. Install the companion APK on your Galaxy.
+2. Open the DMG, drag **Audio Bridge.app** to **Applications**, and launch it. Look for the earbud icon in the Mac menu bar. Install the companion APK on your Galaxy.
 3. Select the same earbuds in both apps. Complete the Galaxy companion device approval and grant the requested Bluetooth, playback detection, phone and local network permissions. On the Mac, allow Bluetooth, system audio and local network access.
 4. In the Mac menu, choose **휴대폰 연결 코드 복사** (Copy phone pairing code). Paste the code into the Galaxy app under **설정 → 연결 코드 붙여넣기** (Settings → Paste pairing code). Keep this code private.
 5. Verify manual switching in both directions first, then turn on automatic switching in both apps. It starts off by default.

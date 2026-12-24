@@ -11,10 +11,10 @@
 
 ## Mac 설치
 
-1. [Mac 릴리스](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.2)에서
-   `AudioBridge-0.1.0-beta.2-macOS-universal.dmg`를 내려받습니다.
+1. [Mac 릴리스](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.3)에서
+   `AudioBridge-0.1.0-beta.3-macOS-universal.dmg`를 내려받습니다.
 2. DMG를 열고 `Audio Bridge.app`을 `Applications` 폴더로 끌어 넣습니다.
-3. DMG를 꺼낸 뒤 설치한 앱을 실행합니다. 독 아이콘 대신 메뉴바에 `BB OFF`가 나타납니다.
+3. DMG를 꺼낸 뒤 설치한 앱을 실행합니다. 메뉴바에 이어폰 아이콘이 나타납니다. 이어폰 아래의 양방향 화살표는 자동 전환 켜짐, 짧은 선은 꺼짐, 점 세 개는 전환 중을 뜻합니다.
 4. 이 베타는 ad-hoc 서명된 버전이며 Apple 공증을 받지 않았습니다. 처음 실행이 차단되면, 다운로드 출처와
    SHA-256을 확인한 다음 **시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기**를 통해
    이 앱에 대해서만 승인할 수 있습니다. [Apple 공식 절차](https://support.apple.com/en-us/102445).

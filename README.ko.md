@@ -14,9 +14,9 @@ Mac 메뉴바 앱과 Galaxy 보조 앱을 한 쌍으로 사용합니다.
 
 | 파일 | 대상 |
 | --- | --- |
-| [Mac 설치 파일 · DMG](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.2/AudioBridge-0.1.0-beta.2-macOS-universal.dmg) | Apple Silicon·Intel, macOS 14.2 이상 |
+| [Mac 설치 파일 · DMG](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.3/AudioBridge-0.1.0-beta.3-macOS-universal.dmg) | Apple Silicon·Intel, macOS 14.2 이상 |
 | [Galaxy 앱 · APK](https://github.com/jangMMSoo/audio-bridge/releases/download/v0.1.0-beta.1/AudioBridge-0.1.0-beta.1-android.apk) | Android 17 이상 |
-| [Mac 릴리스 및 SHA-256](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.2) | ZIP 대체 파일·무결성 확인·변경 내역 |
+| [Mac 릴리스 및 SHA-256](https://github.com/jangMMSoo/audio-bridge/releases/tag/v0.1.0-beta.3) | ZIP 대체 파일·무결성 확인·변경 내역 |
 
 Intel Mac은 교차 빌드·파일 구조 검사만 통과했으며 실제 Intel 장비 실행은 확인하지 않았습니다.
 Android 16 이하에는 자동 연결에 필요한 공개 Bluetooth API가 없어 이 APK를 설치할 수 없습니다.
@@ -31,7 +31,7 @@ Mac 베타는 ad-hoc 서명된 버전이며 Apple 공증을 받지 않았습니�
    인터넷에서 받은 앱의 실행이 차단되면 [Mac 설치 안내](USER_GUIDE.ko.md#mac-설치)를 확인하세요.
 3. Galaxy에 APK를 설치하고 Audio Bridge를 엽니다. **이어폰 선택 · 등록**에서 같은 이어폰을
    선택합니다. 이어서 **진단 → 선택 이어폰 사용자 승인 등록**을 눌러 시스템 승인을 완료합니다.
-4. Mac 메뉴바 `BB OFF`에서 **휴대폰 연결 코드 복사**를 선택합니다. 이 코드를 본인의
+4. Mac 메뉴바의 이어폰 아이콘을 열고 **휴대폰 연결 코드 복사**를 선택합니다. 이 코드를 본인의
    Galaxy로 전달하고 Audio Bridge **설정 → 연결 코드 붙여넣기**에 입력합니다.
    연결 코드는 두 기기의 인증 정보입니다. 공개 게시물·이슈에 올리지 마세요.
 5. Mac의 Bluetooth·시스템 오디오·로컬 네트워크 접근과 Galaxy의 근처 기기·전화 상태·알림·
